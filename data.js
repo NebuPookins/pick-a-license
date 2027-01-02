@@ -1,5 +1,5 @@
 window.APP_DATA = {
-  "generatedAt": "2026-03-10T05:24:54.157Z",
+  "generatedAt": "2027-01-02T10:29:39.405Z",
   "source": "https://github.com/github/choosealicense.com",
   "rules": {
     "permissions": [
@@ -1000,6 +1000,32 @@ window.APP_DATA = {
         "include-copyright"
       ],
       "limitations": [
+        "liability",
+        "warranty"
+      ]
+    },
+    {
+      "id": "rpl-1.5",
+      "title": "Reciprocal Public License 1.5",
+      "spdxId": "RPL-1.5",
+      "description": "Permissions of this copyleft license are conditioned on disclosing source code of extensions when the licensed software is deployed, including internally within an organization or over a network, under the same license. Modifications must be documented, and copyright, license, and attribution notices preserved. Contributors provide an express grant of patent rights.",
+      "url": "https://choosealicense.com/licenses/rpl-1.5/",
+      "permissions": [
+        "commercial-use",
+        "modifications",
+        "distribution",
+        "patent-use",
+        "private-use"
+      ],
+      "conditions": [
+        "include-copyright",
+        "disclose-source",
+        "document-changes",
+        "network-use-disclose",
+        "same-license"
+      ],
+      "limitations": [
+        "trademark-use",
         "liability",
         "warranty"
       ]
